@@ -87,9 +87,257 @@
       "publication": {
         "release_notes": "Improved Spanish and English discovery, first-use prompts and sourced result guidance across Spain utilities. No new data access, payment features or background monitoring.",
         "translations": {
+          "am": {
+            "subtitle": "የስፔን ስታቲስቲክስ እና INE",
+            "description": "የተረጋገጠ የINE ተከታታይ ኮድ በመጠቀም የስፔንን ኦፊሴላዊ ስታቲስቲክስ ያወዳድሩ። የሚገኙ የቁጥር ምልከታዎችን ከተከታታይ ስም፣ የታዩ ወቅቶች እና መለኪያዎች ጋር ያግኙ። ሲገለጽ የመጨረሻዎቹን ሁለት ተጠቃሚ እሴቶች ከፍፁም ለውጥ እና የሂሳብ መቶኛ ለውጥ ጋር ከኦፊሴላዊ የምንጭ አገናኞች ጋር ያወዳድሩ። በሪፖርት ውስጥ ከመጥቀስዎ በፊት አመልካችን ለመፈተሽ ጠቃሚ ነው። አገናኙ የተከታታይ ኮድ ይፈልጋል እና ከርዕስ አይፈልገውም። ተደራሽ የሆነ ተከታታይ ታሪካዊ ሊሆን ይችላል፤ ለውጡ በራስ-ሰር ዓመታዊ መጠን ወይም ትንበያ አይደለም።"
+          },
+          "ar": {
+            "subtitle": "إحصاءات إسبانيا ومؤشرات INE",
+            "description": "قارن الإحصاءات الرسمية لإسبانيا باستخدام رمز سلسلة INE متحقق منه. احصل على القيم الرقمية المتاحة مع اسم السلسلة والفترات المرصودة والوحدات. قارن آخر قيمتين صالحتين بالتغير المطلق والتغير النسبي الحسابي عند إمكانية حسابهما، مع الحفاظ على الروابط الرسمية للمصدر. مفيد للتحقق من مؤشر قبل الاستشهاد به في تقرير. يتطلب الموصل رمز سلسلة ولا يكتشفه من موضوع عام. قد تكون السلسلة المتاحة تاريخية، ولا يمثل التغير تلقائياً معدلاً سنوياً أو توقعاً مستقبلياً."
+          },
+          "bg-BG": {
+            "subtitle": "Испанска статистика и INE",
+            "description": "Сравнявайте официалната статистика на Испания чрез проверен код на серия от INE. Получете наличните числови наблюдения с името на серията, наблюдаваните периоди и мерните единици. Сравнете последните две използваеми стойности с абсолютната и аритметичната процентна промяна, когато е определена, като запазите официалните връзки към източника. Полезно за проверка на показател преди цитиране в доклад. Конекторът изисква код на серия и не го намира по тема. Достъпната серия може да е историческа; промяната не е автоматично годишен темп или прогноза."
+          },
+          "bn-BD": {
+            "subtitle": "স্পেনের পরিসংখ্যান ও INE",
+            "description": "যাচাইকৃত INE সিরিজ কোড ব্যবহার করে স্পেনের সরকারি পরিসংখ্যান তুলনা করুন। সিরিজের নাম, পর্যবেক্ষিত সময়কাল এবং এককসহ উপলব্ধ সংখ্যাসূচক পর্যবেক্ষণ পান। প্রযোজ্য হলে সরকারি উৎসের লিংকসহ সর্বশেষ দুটি ব্যবহারযোগ্য মানের পরম পরিবর্তন ও গাণিতিক শতাংশ পরিবর্তন তুলনা করুন। প্রতিবেদনে উদ্ধৃত করার আগে কোনো সূচক যাচাই করতে এটি সহায়ক। সংযোগকারীর জন্য সিরিজ কোড প্রয়োজন; এটি বিষয় থেকে কোড খুঁজে বের করে না। প্রাপ্ত সিরিজ ঐতিহাসিক হতে পারে এবং পরিবর্তনটি স্বয়ংক্রিয়ভাবে বার্ষিক হার বা পূর্বাভাস নয়।"
+          },
+          "bs-BA": {
+            "subtitle": "Statistika Španije i INE",
+            "description": "Uporedite zvaničnu statistiku Španije koristeći provjereni kod INE serije. Dobijte dostupna numerička opažanja uz naziv serije, posmatrane periode i jedinice. Uporedite posljednje dvije upotrebljive vrijednosti s apsolutnom i aritmetičkom procentualnom promjenom kada je definisana, uz očuvanje zvaničnih izvornih linkova. Korisno za provjeru pokazatelja prije navođenja u izvještaju. Konektor zahtijeva kod serije i ne pronalazi ga po temi. Dostupna serija može biti historijska; promjena nije automatski godišnja stopa niti prognoza."
+          },
+          "ca-ES": {
+            "subtitle": "Estadístiques d'Espanya i INE",
+            "description": "Compara estadístiques oficials d'Espanya mitjançant un codi de sèrie verificat de l'INE. Obtén les observacions numèriques disponibles amb el nom de la sèrie, els períodes observats i les unitats. Compara els dos darrers valors utilitzables amb el canvi absolut i el canvi percentual aritmètic quan estigui definit, mantenint els enllaços oficials. Útil per comprovar un indicador abans de citar-lo en un informe. El connector necessita un codi de sèrie i no el descobreix per tema. Una sèrie accessible pot ser històrica; el canvi no equival automàticament a una taxa anual ni a una previsió."
+          },
+          "cs-CZ": {
+            "subtitle": "Španělské statistiky a INE",
+            "description": "Porovnávejte oficiální statistiky Španělska pomocí ověřeného kódu řady INE. Získejte dostupná číselná pozorování s názvem řady, sledovanými obdobími a jednotkami. Porovnejte poslední dvě použitelné hodnoty s absolutní změnou a aritmetickou procentní změnou, pokud je definována, se zachováním oficiálních odkazů. Užitečné pro ověření ukazatele před citací ve zprávě. Konektor vyžaduje kód řady a nevyhledává jej podle tématu. Dostupná řada může být historická; změna není automaticky roční mírou ani prognózou."
+          },
+          "da-DK": {
+            "subtitle": "Spansk statistik og INE",
+            "description": "Sammenlign officiel spansk statistik ved hjælp af en bekræftet INE-seriekode. Hent tilgængelige numeriske observationer med serienavn, observerede perioder og enheder. Sammenlign de to seneste anvendelige værdier med absolut ændring og aritmetisk procentvis ændring, når den er defineret, med officielle kildelinks. Nyttigt til at kontrollere en indikator før citering i en rapport. Forbindelsen kræver en seriekode og finder den ikke ud fra et emne. En tilgængelig serie kan være historisk; ændringen er ikke automatisk en årlig rate eller prognose."
+          },
+          "de-DE": {
+            "subtitle": "Spanien-Statistiken & INE",
+            "description": "Vergleichen Sie amtliche Statistiken aus Spanien über einen verifizierten INE-Reihencode. Erhalten Sie verfügbare numerische Beobachtungen mit Reihennamen, Erhebungszeiträumen und Einheiten. Vergleichen Sie die letzten beiden nutzbaren Werte mit absoluter Veränderung und arithmetischer prozentualer Veränderung, sofern definiert, samt offiziellen Quellenlinks. Nützlich zur Prüfung eines Indikators vor dem Zitieren in einem Bericht. Der Konnektor benötigt einen Reihencode und findet ihn nicht anhand eines Themas. Eine abrufbare Reihe kann historisch sein; die Veränderung ist nicht automatisch eine Jahresrate oder Prognose."
+          },
+          "el-GR": {
+            "subtitle": "Στατιστικά Ισπανίας & INE",
+            "description": "Συγκρίνετε επίσημες στατιστικές της Ισπανίας χρησιμοποιώντας επαληθευμένο κωδικό σειράς του INE. Λάβετε διαθέσιμες αριθμητικές παρατηρήσεις με το όνομα σειράς, τις περιόδους και τις μονάδες. Συγκρίνετε τις δύο τελευταίες αξιοποιήσιμες τιμές με απόλυτη και αριθμητική ποσοστιαία μεταβολή όταν ορίζεται, διατηρώντας τους επίσημους συνδέσμους. Χρήσιμο για έλεγχο δείκτη πριν από αναφορά σε έκθεση. Ο σύνδεσμος απαιτεί κωδικό σειράς και δεν τον εντοπίζει από θέμα. Μια προσβάσιμη σειρά μπορεί να είναι ιστορική· η μεταβολή δεν αποτελεί αυτόματα ετήσιο ρυθμό ή πρόβλεψη."
+          },
+          "es-419": {
+            "subtitle": "Estadísticas de España e INE",
+            "description": "Compara estadísticas oficiales de España usando un código de serie verificado del INE. Obtén las observaciones numéricas disponibles con el nombre de la serie, periodos observados y unidades. Compara los últimos dos valores utilizables con el cambio absoluto y el cambio porcentual aritmético cuando sea posible, manteniendo los enlaces oficiales. Útil para verificar un indicador antes de citarlo en un informe. El conector requiere un código de serie y no lo busca por tema. Una serie accesible puede ser histórica; el cambio no equivale automáticamente a una tasa anual ni a un pronóstico."
+          },
           "es-ES": {
             "subtitle": "Estadísticas de España",
             "description": "Datos y consultas de España. Compara estadísticas oficiales españolas de una serie del INE. Indica un código de serie verificado para consultar observaciones y comparar dos periodos numéricos comparables disponibles. Conserva nombre, periodos y unidades junto a los valores, cambio absoluto y cambio porcentual cuando se pueda calcular. Los enlaces oficiales permiten revisar la serie. El conector necesita su código: no descubre series solo por tema, predice valores ni acredita que una serie accesible siga vigente. El cambio entre observaciones no equivale automáticamente a una tasa anual."
+          },
+          "et-EE": {
+            "subtitle": "Hispaania statistika ja INE",
+            "description": "Võrrelge Hispaania ametlikku statistikat kontrollitud INE seeriakoodi abil. Hankige saadaolevad arvulised vaatlused koos seeria nime, vaatlusperioodide ja ühikutega. Võrrelge kahte viimast kasutatavat väärtust absoluutse ja aritmeetilise protsendimuutusega, kui see on määratletud, säilitades ametlikud allikalingid. Kasulik näitaja kontrollimiseks enne aruandes viitamist. Ühendus vajab seeriakoodi ega leia seda teema järgi. Kättesaadav seeria võib olla ajalooline; muutus ei ole automaatselt aastamäär ega prognoos."
+          },
+          "fi-FI": {
+            "subtitle": "Espanjan tilastot ja INE",
+            "description": "Vertaile Espanjan virallisia tilastoja vahvistetun INE-sarjakoodin avulla. Hae saatavilla olevat numeeriset havainnot sarjan nimen, havaintojaksojen ja yksiköiden kera. Vertaile kahta viimeisintä käyttökelpoista arvoa absoluuttisella muutoksella ja aritmeettisella prosenttimuutoksella, kun se on määriteltävissä, säilyttäen viralliset lähdelinkit. Hyödyllinen mittarin tarkistamiseen ennen raporttiin viittaamista. Liitin tarvitsee sarjakoodin eikä etsi sitä aiheen perusteella. Saatavilla oleva sarja voi olla historiallinen; muutos ei ole automaattisesti vuositaso tai ennuste."
+          },
+          "fr-CA": {
+            "subtitle": "Statistiques d'Espagne et INE",
+            "description": "Comparez des statistiques officielles d'Espagne à l'aide d'un code de série INE vérifié. Obtenez les observations numériques disponibles avec le nom de la série, les périodes observées et les unités. Comparez les deux dernières valeurs exploitables avec la variation absolue et la variation arithmétique en pourcentage lorsqu'elle est définie, tout en conservant les liens officiels. Utile pour vérifier un indicateur avant de le citer dans un rapport. Le connecteur exige un code de série et ne le découvre pas par sujet. Une série accessible peut être historique; la variation n'est pas automatiquement un taux annuel ni une prévision."
+          },
+          "fr-FR": {
+            "subtitle": "Statistiques d'Espagne et INE",
+            "description": "Comparez des statistiques officielles d'Espagne à l'aide d'un code de série INE vérifié. Obtenez les observations numériques disponibles avec le nom de la série, les périodes observées et les unités. Comparez les deux dernières valeurs exploitables avec l'écart absolu et la variation arithmétique en pourcentage lorsqu'elle est définie, en conservant les liens officiels. Utile pour vérifier un indicateur avant de le citer dans un rapport. Le connecteur requiert un code de série et ne le recherche pas par thème. Une série accessible peut être historique ; l'écart n'est pas automatiquement un taux annuel ni une prévision."
+          },
+          "gu-IN": {
+            "subtitle": "સ્પેન આંકડા અને INE",
+            "description": "ચકાસાયેલ INE શ્રેણી કોડનો ઉપયોગ કરીને સ્પેનના સત્તાવાર આંકડાઓની તુલના કરો. શ્રેણીનું નામ, અવલોકન સમયગાળા અને એકમો સાથે ઉપલબ્ધ સંખ્યાત્મક અવલોકનો મેળવો. સત્તાવાર સ્ત્રોત લિંક્સ જાળવીને છેલ્લા બે ઉપયોગી મૂલ્યોની નિરપેક્ષ અને ગણિતીય ટકાવારી ફેરફાર સાથે તુલના કરો. અહેવાલમાં ટાંકતા પહેલા સૂચક તપાસવા માટે ઉપયોગી. કનેક્ટરને શ્રેણી કોડની જરૂર છે અને તે વિષય પરથી કોડ શોધતું નથી. ઉપલબ્ધ શ્રેણી ઐતિહાસિક હોઈ શકે છે; ફેરફાર આપમેળે વાર્ષિક દર કે આગાહી નથી."
+          },
+          "hi-IN": {
+            "subtitle": "स्पेन के आँकड़े और INE",
+            "description": "सत्यापित INE सीरीज़ कोड का उपयोग करके स्पेन के आधिकारिक आँकड़ों की तुलना करें। सीरीज़ के नाम, अवलोकन अवधि और इकाइयों के साथ उपलब्ध संख्यात्मक मान प्राप्त करें। परिभाषित होने पर आधिकारिक स्रोत लिंक के साथ अंतिम दो उपयोगी मानों के निरपेक्ष और अंकगणितीय प्रतिशत परिवर्तन की तुलना करें। रिपोर्ट में उद्धृत करने से पहले संकेतक की जाँच के लिए उपयोगी। कनेक्टर को सीरीज़ कोड चाहिए और यह विषय से कोड नहीं खोजता। उपलब्ध सीरीज़ ऐतिहासिक हो सकती है; परिवर्तन अपने आप वार्षिक दर या पूर्वानुमान नहीं है।"
+          },
+          "hr-HR": {
+            "subtitle": "Statistika Španjolske i INE",
+            "description": "Usporedite službene statistike Španjolske pomoću provjerenog koda INE serije. Dohvatite dostupna brojčana opažanja s nazivom serije, promatranim razdobljima i jedinicama. Usporedite posljednje dvije iskoristive vrijednosti s apsolutnom i aritmetičkom postotnom promjenom kada je definirana, uz očuvanje službenih poveznica. Korisno za provjeru pokazatelja prije navođenja u izvješću. Konektor zahtijeva kod serije i ne otkriva ga prema temi. Dostupna serija može biti povijesna; promjena nije automatski godišnja stopa ni prognoza."
+          },
+          "hu-HU": {
+            "subtitle": "Spanyol statisztikák és INE",
+            "description": "Hasonlítsa össze Spanyolország hivatalos statisztikáit ellenőrzött INE-sorozatkód alapján. Kérje le az elérhető számértékeket a sorozat nevével, a megfigyelt időszakokkal és mértékegységekkel. Hasonlítsa össze az utolsó két használható értéket abszolút és számtani százalékos változással, ha meghatározható, a hivatalos forráslinkek megtartásával. Hasznos egy mutató ellenőrzéséhez a jelentésben való idézés előtt. A csatlakozó sorozatkódot igényel, témakör alapján nem keres kódot. Egy elérhető sorozat lehet történeti; a változás nem automatikusan éves ráta vagy előrejelzés."
+          },
+          "hy-AM": {
+            "subtitle": "Իսպանիայի վիճակագրություն",
+            "description": "Համեմատեք Իսպանիայի պաշտոնական վիճակագրությունը INE-ի ստուգված շարքի կոդի միջոցով։ Ստացեք հասանելի թվային դիտարկումները՝ շարքի անվանմամբ, դիտարկված ժամանակաշրջաններով և միավորներով։ Համեմատեք վերջին երկու կիրառելի արժեքները՝ բացարձակ և թվաբանական տոկոսային փոփոխությամբ, երբ այն սահմանված է, պահպանելով պաշտոնական հղումները։ Օգտակար է ցուցանիշը զեկույցում մեջբերելուց առաջ ստուգելու համար։ Միակցիչը պահանջում է շարքի կոդ և թեմայով չի գտնում այն։ Հասանելի շարքը կարող է լինել պատմական․ փոփոխությունը ինքնաբերաբար տարեկան տեմպ կամ կանխատեսում չէ։"
+          },
+          "id-ID": {
+            "subtitle": "Statistik Spanyol & INE",
+            "description": "Bandingkan statistik resmi Spanyol menggunakan kode seri INE yang terverifikasi. Dapatkan pengamatan numerik yang tersedia beserta nama seri, periode pengamatan, dan satuannya. Bandingkan dua nilai terakhir yang dapat digunakan dengan perubahan absolut serta perubahan persentase aritmetika bila terdefinisi, dengan tautan sumber resmi. Berguna untuk memeriksa indikator sebelum mengutipnya dalam laporan. Konektor memerlukan kode seri dan tidak menemukannya dari topik. Seri yang tersedia bisa bersifat historis; perubahannya bukan otomatis laju tahunan atau prakiraan."
+          },
+          "is-IS": {
+            "subtitle": "Spænskar tölur og INE",
+            "description": "Berðu saman opinbera tölfræði frá Spáni með staðfestum INE-raðakóða. Sæktu tiltækar tölulegar mælingar ásamt nafni raðar, tímabilum og einingum. Berðu saman tvö síðustu nothæfu gildin með tölulegri breytingu og prósentubreytingu þegar hún er skilgreind, með opinberum heimildatenglum. Gagnlegt til að sannreyna vísi áður en vitnað er í hann í skýrslu. Tengið krefst raðakóða og finnur hann ekki eftir efni. Aðgengileg röð getur verið söguleg; breytingin er ekki sjálfkrafa árstíðabundið hlutfall eða spá."
+          },
+          "it-IT": {
+            "subtitle": "Statistiche Spagna e INE",
+            "description": "Confronta le statistiche ufficiali della Spagna utilizzando un codice serie INE verificato. Ottieni le osservazioni numeriche disponibili con nome della serie, periodi osservati e unità di misura. Confronta gli ultimi due valori utilizzabili con variazione assoluta e variazione percentuale aritmetica quando definita, mantenendo i link ufficiali. Utile per verificare un indicatore prima di citarlo in una relazione. Il connettore richiede un codice serie e non lo individua per argomento. Una serie accessibile può essere storica; la variazione non è automaticamente un tasso annuo o una previsione."
+          },
+          "ja-JP": {
+            "subtitle": "スペイン統計・INE指標データ",
+            "description": "検証済みのINE系列コードを使ってスペインの公式統計を比較します。利用可能な数値データとともに、系列名、観測期間、単位を取得し、定義可能な場合は直近2つの有効値の絶対変化および算術変化率を公式リンク付きで比較します。レポートで引用する前に指標を確認するのに役立ちます。このコネクタには系列コードが必要であり、トピックからコードを検索しません。取得可能な系列は過去データの場合があり、変化値は自動的に年率や予測値になるわけではありません。"
+          },
+          "ka-GE": {
+            "subtitle": "ესპანეთის სტატისტიკა და INE",
+            "description": "შეადარეთ ესპანეთის ოფიციალური სტატისტიკა INE-ს გადამოწმებული სერიის კოდის გამოყენებით. მიიღეთ ხელმისაწვდომი რიცხვითი დაკვირვებები სერიის სახელით, პერიოდებითა და ერთეულებით. შეადარეთ ბოლო ორი გამოყენებადი მნიშვნელობა აბსოლუტური და არითმეტიკული პროცენტული ცვლილებით ოფიციალური წყაროს ბმულებთან ერთად. სასარგებლოა მაჩვენებლის შესამოწმებლად ანგარიშში ციტირებამდე. კონექტორი მოითხოვს სერიის კოდს და თემით არ ეძებს. სერია შეიძლება იყოს ისტორიული; ცვლილება ავტომატურად არ ნიშნავს წლიურ ტემპს ან პროგნოზს."
+          },
+          "kk": {
+            "subtitle": "Испания статистикасы және INE",
+            "description": "Тексерілген INE серия коды арқылы Испанияның ресми статистикасын салыстырыңыз. Қолжетімді сандық бақылауларды серия атауы, бақылау кезеңдері және өлшем бірліктерімен алыңыз. Мүмкін болған жағдайда соңғы екі жарамды мәнді абсолютті және арифметикалық пайыздық өзгеріспен салыстырып, ресми сілтемелерді сақтаңыз. Есепте көрсеткішті келтірмес бұрын тексеруге пайдалы. Коннектор серия кодын талап етеді, тақырып бойынша іздемейді. Қолжетімді серия тарихи болуы мүмкін; өзгеріс автоматты түрде жылдық мөлшерлеме немесе болжам емес."
+          },
+          "kn-IN": {
+            "subtitle": "ಸ್ಪೇನ್ ಅಂಕಿಅಂಶಗಳು ಮತ್ತು INE",
+            "description": "ಪರಿಶೀಲಿಸಿದ INE ಸರಣಿ ಕೋಡ್ ಬಳಸಿ ಸ್ಪೇನ್‌ನ ಅಧಿಕೃತ ಅಂಕಿಅಂಶಗಳನ್ನು ಹೋಲಿಸಿ. ಸರಣಿಯ ಹೆಸರು, ಗಮನಿಸಿದ ಅವಧಿಗಳು ಮತ್ತು ಘಟಕಗಳೊಂದಿಗೆ ಲಭ್ಯವಿರುವ ಸಂಖ್ಯಾತ್ಮಕ ವೀಕ್ಷಣೆಗಳನ್ನು ಪಡೆಯಿರಿ. ವ್ಯಾಖ್ಯಾನಿಸಲ್ಪಟ್ಟಾಗ ಅಧಿಕೃತ ಮೂಲ ಲಿಂಕ್‌ಗಳೊಂದಿಗೆ ಕೊನೆಯ ಎರಡು ಉಪಯುಕ್ತ ಮೌಲ್ಯಗಳನ್ನು ನಿರಪೇಕ್ಷ ಬದಲಾವಣೆ ಮತ್ತು ಗಣಿತೀಯ ಶೇಕಡಾ ಬದಲಾವಣೆಯೊಂದಿಗೆ ಹೋಲಿಸಿ. ವರದಿಯಲ್ಲಿ ಉಲ್ಲೇಖಿಸುವ ಮೊದಲು ಸೂಚಕವನ್ನು ಪರಿಶೀಲಿಸಲು ಉಪಯುಕ್ತ. ಕನೆಕ್ಟರ್‌ಗೆ ಸರಣಿ ಕೋಡ್ ಅಗತ್ಯವಿದೆ ಮತ್ತು ವಿಷಯದಿಂದ ಕೋಡ್ ಹುಡುಕುವುದಿಲ್ಲ. ಲಭ್ಯವಿರುವ ಸರಣಿ ಐತಿಹಾಸಿಕವಾಗಿರಬಹುದು; ಬದಲಾವಣೆಯು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ವಾರ್ಷಿಕ ದರ ಅಥವಾ ಮುನ್ಸೂಚನೆಯಲ್ಲ."
+          },
+          "ko-KR": {
+            "subtitle": "스페인 통계 및 INE 지표",
+            "description": "검증된 INE 계열 코드를 사용해 스페인 공식 통계를 비교합니다. 계열명, 관측 기간, 단위와 함께 제공되는 수치 관측값을 조회하고, 계산 가능한 경우 최근 두 유효 값의 절대 변화와 산술 백분율 변화를 공식 출처 링크와 함께 비교합니다. 보고서에 인용하기 전에 지표를 확인하는 데 유용합니다. 커넥터에는 계열 코드가 필요하며 주제만으로 코드를 찾지는 않습니다. 조회되는 계열은 과거 데이터일 수 있으며, 변화값이 자동으로 연율이나 전망치를 뜻하지는 않습니다."
+          },
+          "lt-LT": {
+            "subtitle": "Ispanijos statistika ir INE",
+            "description": "Palyginkite oficialią Ispanijos statistiką naudodami patvirtintą INE serijos kodą. Gaukite turimus skaitinius stebėjimus su serijos pavadinimu, stebėtais laikotarpiais ir vienetais. Palyginkite dvi paskutines tinkamas reikšmes pagal absoliutųjį ir aritmetinį procentinį pokytį, kai jis apibrėžtas, išsaugodami oficialias nuorodas. Naudinga patikrinant rodiklį prieš cituojant ataskaitoje. Jungtis reikalauja serijos kodo ir neieško jo pagal temą. Prieinama serija gali būti istorinė; pokytis automatiškai nėra metinis tempas ar prognozė."
+          },
+          "lv-LV": {
+            "subtitle": "Spānijas statistika un INE",
+            "description": "Salīdziniet Spānijas oficiālo statistiku, izmantojot pārbaudītu INE sērijas kodu. Iegūstiet pieejamos skaitliskos novērojumus ar sērijas nosaukumu, novērotajiem periodiem un mērvienībām. Salīdziniet pēdējās divas izmantojamās vērtības pēc absolūtās un aritmētiskās procentuālās izmaiņas, kad tā ir noteikta, saglabājot oficiālās avotu saites. Noderīgi rādītāja pārbaudei pirms citēšanas pārskatā. Savienotājam nepieciešams sērijas kods, un tas neatrod kodu pēc tēmas. Pieejamā sērija var būt vēsturiska; izmaiņa nav automātiski gada temps vai prognoze."
+          },
+          "mk-MK": {
+            "subtitle": "Шпанска статистика и INE",
+            "description": "Споредете ја официјалната статистика на Шпанија со проверен код на серија од INE. Добијте ги достапните нумерички набљудувања со називот на серијата, периодите и единиците. Споредете ги последните две употребливи вредности со апсолутна и аритметичка процентуална промена кога е дефинирана, со зачувани официјални линкови. Корисно за проверка на показател пред цитирање во извештај. Конекторот бара код на серија и не го открива по тема. Достапната серија може да биде историска; промената не е автоматски годишна стапка или прогноза."
+          },
+          "ml-IN": {
+            "subtitle": "സ്പെയിൻ സ്ഥിതിവിവരവും INE",
+            "description": "സാധൂകരിച്ച INE സീരീസ് കോഡ് ഉപയോഗിച്ച് സ്പെയിനിലെ ഔദ്യോഗിക സ്ഥിതിവിവരക്കണക്കുകൾ താരതമ്യം ചെയ്യുക. സീരീസ് പേര്, നിരീക്ഷിച്ച കാലയളവുകൾ, യൂണിറ്റുകൾ എന്നിവയോടൊപ്പം ലഭ്യമായ സംഖ്യാപരമായ നിരീക്ഷണങ്ങൾ നേടുക. നിർവചിക്കപ്പെട്ടിട്ടുണ്ടെങ്കിൽ ഔദ്യോഗിക ഉറവിട ലിങ്കുകളോടെ അവസാനത്തെ രണ്ട് ഉപയോഗപ്രദമായ മൂല്യങ്ങളുടെ കേവല മാറ്റവും ഗണിത ശതമാന മാറ്റവും താരതമ്യം ചെയ്യുക. റിപ്പോർട്ടിൽ ഉദ്ധരിക്കുന്നതിന് മുമ്പ് സൂചകം പരിശോധിക്കാൻ ഉപകാരപ്രദം. കണക്ടറിന് സീരീസ് കോഡ് ആവശ്യമാണ്; വിഷയത്തിൽ നിന്ന് കോഡ് കണ്ടെത്തുന്നില്ല. ലഭ്യമായ സീരീസ് ചരിത്രപരമായിരിക്കാം; മാറ്റം സ്വയമേവ വാർഷിക നിരക്കോ പ്രവചനമോ അല്ല."
+          },
+          "mn-MN": {
+            "subtitle": "Испанийн статистик ба INE",
+            "description": "Баталгаажсан INE цувралын кодоор Испанийн албан ёсны статистикийг харьцуулна уу. Боломжит тоон ажиглалтыг цувралын нэр, хугацаа, нэгжийн хамт авна уу. Тодорхойлогдох боломжтой үед сүүлийн хоёр ашиглагдахуйц утгыг абсолют болон арифметик хувийн өөрчлөлтөөр харьцуулж, албан ёсны эх сурвалжийн холбоосыг хадгална. Тайланд иш татахаас өмнө үзүүлэлтийг шалгахад хэрэгтэй. Холбогч нь цувралын код шаарддаг бөгөөд сэдвээр хайж олдоггүй. Нээлттэй цуврал нь түүхэн байж болох ба өөрчлөлт нь автоматаар жилийн хурд эсвэл таамаг биш."
+          },
+          "mr-IN": {
+            "subtitle": "स्पेन आकडेवारी आणि INE",
+            "description": "पडताळलेल्या INE मालिका कोडचा वापर करून स्पेनच्या अधिकृत आकडेवारीची तुलना करा. मालिकेचे नाव, निरीक्षण कालावधी आणि एककांसह उपलब्ध संख्यात्मक निरीक्षणे मिळवा. परिभाषित असल्यास अधिकृत स्रोत दुव्यांसह शेवटच्या दोन उपयुक्त मूल्यांची निरपेक्ष आणि अंकगणितीय टक्केवारी बदलासह तुलना करा. अहवालात संदर्भ देण्यापूर्वी निर्देशक तपासण्यासाठी उपयुक्त. कनेक्टरला मालिका कोड आवश्यक असतो आणि तो विषयावरून कोड शोधत नाही. उपलब्ध मालिका ऐतिहासिक असू शकते; बदल म्हणजे आपोआप वार्षिक दर किंवा अंदाज नव्हे."
+          },
+          "ms-MY": {
+            "subtitle": "Statistik Sepanyol & INE",
+            "description": "Bandingkan statistik rasmi Sepanyol menggunakan kod siri INE yang disahkan. Dapatkan pemerhatian berangka yang tersedia bersama nama siri, tempoh pemerhatian dan unit. Bandingkan dua nilai terakhir yang boleh digunakan dengan perubahan mutlak serta perubahan peratusan aritmetik apabila tertakrif, sambil mengekalkan pautan sumber rasmi. Berguna untuk menyemak penunjuk sebelum memetiknya dalam laporan. Penyambung memerlukan kod siri dan tidak mencarinya daripada topik. Siri yang boleh diakses mungkin bersifat sejarah; perubahan bukan secara automatik kadar tahunan atau ramalan."
+          },
+          "my-MM": {
+            "subtitle": "စပိန်စာရင်းအင်းနှင့် INE",
+            "description": "အတည်ပြုထားသော INE စီးရီးကုဒ်ကို အသုံးပြု၍ စပိန်နိုင်ငံ၏ တရားဝင်စာရင်းအင်းများကို နှိုင်းယှဉ်ပါ။ စီးရီးအမည်၊ ကာလနှင့် ယူနစ်များပါဝင်သော ကိန်းဂဏန်းအချက်အလက်များကို ရယူပါ။ တွက်ချက်နိုင်ပါက နောက်ဆုံးအသုံးပြုနိုင်သော တန်ဖိုးနှစ်ခုကို တရားဝင်လင့်ခ်များနှင့်အတူ ပကတိပြောင်းလဲမှုနှင့် ရာခိုင်နှုန်းပြောင်းလဲမှုဖြင့် နှိုင်းယှဉ်ပါ။ အစီရင်ခံစာတွင် မကိုးကားမီ အညွှန်းကိန်းကို စစ်ဆေးရန် အသုံးဝင်သည်။ ချိတ်ဆက်ကိရိယာသည် စီးရီးကုဒ်လိုအပ်ပြီး ခေါင်းစဉ်ဖြင့် ရှာဖွေမပေးပါ။ စီးရီးသည် သမိုင်းကြောင်းဒေတာ ဖြစ်နိုင်ပြီး နှစ်စဉ်နှုန်း သို့မဟုတ် ခန့်မှန်းချက် မဟုတ်ပါ။"
+          },
+          "nb-NO": {
+            "subtitle": "Spansk statistikk og INE",
+            "description": "Sammenlign offisiell statistikk fra Spania ved hjelp av en bekreftet INE-seriekode. Hent tilgjengelige tallobservasjoner med serienavn, observerte perioder og enheter. Sammenlign de to siste brukbare verdiene med absolutt endring og aritmetisk prosentendring når den er definert, med offisielle kildelenker. Nyttig for å kontrollere en indikator før den siteres i en rapport. Koblingen krever en seriekode og finner den ikke ut fra et tema. En tilgjengelig serie kan være historisk; endringen er ikke automatisk en årlig rate eller prognose."
+          },
+          "nl-NL": {
+            "subtitle": "Spaanse statistieken en INE",
+            "description": "Vergelijk officiële statistieken uit Spanje met een geverifieerde INE-reeks­code. Haal beschikbare numerieke waarnemingen op met reeksnaam, waargenomen perioden en eenheden. Vergelijk de laatste twee bruikbare waarden met absolute verandering en rekenkundige procentuele verandering indien gedefinieerd, met behoud van officiële bronlinks. Handig om een indicator te controleren vóór vermelding in een rapport. De connector vereist een reekscode en vindt deze niet op basis van een onderwerp. Een toegankelijke reeks kan historisch zijn; de verandering is niet automatisch een jaarpercentage of prognose."
+          },
+          "pa": {
+            "subtitle": "ਸਪੇਨ ਦੇ ਅੰਕੜੇ ਅਤੇ INE",
+            "description": "ਤਸਦੀਕ ਕੀਤੇ INE ਸੀਰੀਜ਼ ਕੋਡ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਸਪੇਨ ਦੇ ਅਧਿਕਾਰਤ ਅੰਕੜਿਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਸੀਰੀਜ਼ ਦੇ ਨਾਮ, ਦੇਖੇ ਗਏ ਸਮੇਂ ਅਤੇ ਇਕਾਈਆਂ ਸਮੇਤ ਉਪਲਬਧ ਅੰਕੜਾਤਮਕ ਮੁੱਲ ਪ੍ਰਾਪਤ ਕਰੋ। ਪਰਿਭਾਸ਼ਿਤ ਹੋਣ 'ਤੇ ਅਧਿਕਾਰਤ ਸਰੋਤ ਲਿੰਕਾਂ ਸਮੇਤ ਆਖਰੀ ਦੋ ਵਰਤੋਂਯੋਗ ਮੁੱਲਾਂ ਦੀ ਨਿਰਪੇਖ ਤਬਦੀਲੀ ਅਤੇ ਗਣਿਤਿਕ ਪ੍ਰਤੀਸ਼ਤ ਤਬਦੀਲੀ ਨਾਲ ਤੁਲਨਾ ਕਰੋ। ਰਿਪੋਰਟ ਵਿੱਚ ਹਵਾਲਾ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਸੂਚਕ ਦੀ ਜਾਂਚ ਲਈ ਲਾਭਦਾਇਕ। ਕਨੈਕਟਰ ਨੂੰ ਸੀਰੀਜ਼ ਕੋਡ ਦੀ ਲੋੜ ਹੈ ਅਤੇ ਇਹ ਵਿਸ਼ੇ ਤੋਂ ਕੋਡ ਨਹੀਂ ਲੱਭਦਾ। ਉਪਲਬਧ ਸੀਰੀਜ਼ ਇਤਿਹਾਸਕ ਹੋ ਸਕਦੀ ਹੈ; ਤਬਦੀਲੀ ਆਪਣੇ ਆਪ ਸਾਲਾਨਾ ਦਰ ਜਾਂ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ ਹੁੰਦੀ।"
+          },
+          "pl-PL": {
+            "subtitle": "Statystyki Hiszpanii i INE",
+            "description": "Porównuj oficjalne statystyki z Hiszpanii, korzystając ze zweryfikowanego kodu serii INE. Pobierz dostępne obserwacje liczbowe wraz z nazwą serii, okresami i jednostkami. Porównaj dwie ostatnie użyteczne wartości z bezwzględną i arytmetyczną zmianą procentową, jeśli jest określona, zachowując oficjalne linki źródłowe. Przydatne do sprawdzenia wskaźnika przed zacytowaniem go w raporcie. Konektor wymaga kodu serii i nie wyszukuje go po temacie. Dostępna seria może być historyczna; zmiana nie jest automatycznie stopą roczną ani prognozą."
+          },
+          "pt-BR": {
+            "subtitle": "Estatísticas da Espanha e INE",
+            "description": "Compare estatísticas oficiais da Espanha usando um código de série verificado do INE. Obtenha as observações numéricas disponíveis com nome da série, períodos observados e unidades. Compare os dois últimos valores utilizáveis com variação absoluta e variação percentual aritmética quando definida, mantendo os links oficiais. Útil para verificar um indicador antes de citá-lo em um relatório. O conector exige um código de série e não o descobre por assunto. Uma série acessível pode ser histórica; a variação não é automaticamente uma taxa anual ou previsão."
+          },
+          "pt-PT": {
+            "subtitle": "Estatísticas de Espanha e INE",
+            "description": "Compare estatísticas oficiais de Espanha utilizando um código de série verificado do INE. Obtenha as observações numéricas disponíveis com nome da série, períodos observados e unidades. Compare os dois últimos valores utilizáveis com variação absoluta e variação percentual aritmética quando definida, preservando as ligações oficiais. Útil para validar um indicador antes de o citar num relatório. O conector requer um código de série e não o descobre por tema. Uma série acessível pode ser histórica; a variação não equivale automaticamente a uma taxa anual nem a uma previsão."
+          },
+          "ro-RO": {
+            "subtitle": "Statistici din Spania și INE",
+            "description": "Comparați statisticile oficiale ale Spaniei folosind un cod de serie INE verificat. Obțineți observațiile numerice disponibile împreună cu numele seriei, perioadele observate și unitățile. Comparați ultimele două valori utilizabile prin variația absolută și procentuală aritmetică atunci când este definită, păstrând sursele oficiale. Util pentru verificarea unui indicator înainte de citarea într-un raport. Conectorul necesită un cod de serie și nu îl identifică după temă. O serie accesibilă poate fi istorică; variația nu reprezintă automat o rată anuală sau o prognoză."
+          },
+          "ru-RU": {
+            "subtitle": "Статистика Испании и INE",
+            "description": "Сравнивайте официальную статистику Испании по проверенному коду серии INE. Получайте доступные числовые наблюдения с названием серии, периодами и единицами измерения. Сравнивайте два последних пригодных значения с абсолютным и арифметическим процентным изменением, если оно определено, сохраняя официальные ссылки. Удобно для проверки показателя перед цитированием в отчёте. Коннектор требует код серии и не находит его по теме. Доступная серия может быть исторической; изменение не является автоматически годовым темпом или прогнозом."
+          },
+          "sk-SK": {
+            "subtitle": "Španielske štatistiky a INE",
+            "description": "Porovnávajte oficiálne štatistiky Španielska pomocou overeného kódu radu INE. Získajte dostupné číselné pozorovania s názvom radu, sledovanými obdobiami a jednotkami. Porovnajte posledné dve použiteľné hodnoty s absolútnou a aritmetickou percentuálnou zmenou, ak je definovaná, so zachovaním oficiálnych odkazov. Užitočné na overenie ukazovateľa pred citáciou v správe. Konektor vyžaduje kód radu a nevyhľadáva ho podľa témy. Dostupný rad môže byť historický; zmena nie je automaticky ročnou mierou ani prognózou."
+          },
+          "sl-SI": {
+            "subtitle": "Španska statistika in INE",
+            "description": "Primerjajte uradno statistiko Španije s preverjeno kodo serije INE. Pridobite razpoložljiva številčna opažanja z imenom serije, opazovanimi obdobji in enotami. Primerjajte zadnji dve uporabni vrednosti z absolutno in aritmetično odstotno spremembo, kadar je določena, ter ohranite uradne povezave. Uporabno za preverjanje kazalnika pred navedbo v poročilu. Povezovalnik potrebuje kodo serije in je ne poišče po temi. Dostopna serija je lahko zgodovinska; sprememba ni samodejno letna stopnja ali napoved."
+          },
+          "so-SO": {
+            "subtitle": "Tirakoobka Spain & INE",
+            "description": "Isbarbardhig tirakoobka rasmiga ah ee Spain adigoo adeegsanaya kood taxane ah oo INE ah oo la xaqiijiyay. Hel tirooyinka la heli karo oo ay la socdaan magaca taxanaha, xilliyada la eegay iyo halbeegyada. Isbarbardhig labada qiime ee u dambeeya ee la isticmaali karo iyadoo la eegayo isbeddelka tooska ah iyo boqolleyda xisaabeed marka la heli karo, iyadoo la ilaalinayo xiriiriyeyaasha rasmiga ah. Waxay faa'iido u leedahay hubinta tilmaame ka hor intaan lagu xusin warbixin. Xiriiriyuhu wuxuu u baahan yahay koodka taxanaha mana ka helo mowduuc ahaan. Taxanuhu wuxuu noqon karaa mid taariikhi ah; isbeddelku si otomaatig ah uma aha heer sanadle ah ama saadaal."
+          },
+          "sq-AL": {
+            "subtitle": "Statistikat e Spanjës & INE",
+            "description": "Krahasoni statistikat zyrtare të Spanjës duke përdorur një kod të verifikuar serie të INE. Merrni vëzhgimet numerike të disponueshme me emrin e serisë, periudhat e vëzhguara dhe njësitë. Krahasoni dy vlerat e fundit të përdorshme me ndryshimin absolut dhe ndryshimin aritmetik në përqindje kur përcaktohet, duke ruajtur lidhjet zyrtare. E dobishme për verifikimin e një treguesi para citimit në raport. Lidhësi kërkon një kod serie dhe nuk e zbulon atë nga tema. Një seri e qasshme mund të jetë historike; ndryshimi nuk është automatikisht normë vjetore ose parashikim."
+          },
+          "sr-RS": {
+            "subtitle": "Статистика Шпаније и INE",
+            "description": "Упоредите званичну статистику Шпаније помоћу провереног кода INE серије. Преузмите доступна нумеричка запажања са називом серије, посматраним периодима и јединицама. Упоредите последње две употребљиве вредности уз апсолутну и аритметичку процентуалну промену када је дефинисана, уз очување званичних линкова. Корисно за проверу показатеља пре навођења у извештају. Конектор захтева код серије и не проналази га по теми. Доступна серија може бити историјска; промена није аутоматски годишња стопа ни прогноза."
+          },
+          "sv-SE": {
+            "subtitle": "Spansk statistik och INE",
+            "description": "Jämför officiell statistik från Spanien med en verifierad INE-seriekod. Hämta tillgängliga numeriska observationer med seriens namn, observerade perioder och enheter. Jämför de två senaste användbara värdena med absolut förändring och aritmetisk procentuell förändring när den är definierad, med officiella källänkar. Användbart för att kontrollera en indikator innan den citeras i en rapport. Kopplingen kräver en seriekode och söker inte upp den utifrån ett ämne. En tillgänglig serie kan vara historisk; förändringen är inte automatiskt en årstakt eller prognos."
+          },
+          "sw-TZ": {
+            "subtitle": "Takwimu za Uhispania & INE",
+            "description": "Linganisha takwimu rasmi za Uhispania ukitumia msimbo uliothibitishwa wa mfululizo wa INE. Pata takwimu za nambari zilizopo pamoja na jina la mfululizo, vipindi vilivyochunguzwa na vipimo. Linganisha thamani mbili za mwisho zinazoweza kutumika kwa badiliko halisi na asilimia ya hesabu inapobainika, ukiwa na viungo rasmi. Ni muhimu kwa kukagua kiashiria kabla ya kukinukuu katika ripoti. Kiunganishi kinahitaji msimbo wa mfululizo na hakikitafuti kwa mada. Mfululizo unaopatikana unaweza kuwa wa kihistoria; badiliko si kiwango cha mwaka au utabiri moja kwa moja."
+          },
+          "ta-IN": {
+            "subtitle": "ஸ்பெயின் புள்ளியியல் & INE",
+            "description": "சரிபார்க்கப்பட்ட INE தொடர் குறியீட்டைப் பயன்படுத்தி ஸ்பெயினின் அதிகாரப்பூர்வ புள்ளிவிவரங்களை ஒப்பிடுங்கள். தொடர் பெயர், கண்காணிக்கப்பட்ட காலங்கள் மற்றும் அலகுகளுடன் கிடைக்கும் எண் மதிப்புகளைப் பெறுங்கள். வரையறுக்கப்படும்போது அதிகாரப்பூர்வ இணைப்புகளுடன் கடைசி இரண்டு பயனுள்ள மதிப்புகளின் முழுமையான மாற்றத்தையும் கணித சதவீத மாற்றத்தையும் ஒப்பிடுங்கள். அறிக்கையில் மேற்கோள் காட்டும் முன் குறியீட்டைச் சரிபார்க்க உதவும். இதற்குத் தொடர் குறியீடு தேவை; தலைப்பிலிருந்து குறியீட்டைக் கண்டறியாது. கிடைக்கும் தொடர் பழையதாக இருக்கலாம்; மாற்றம் தானாகவே ஆண்டு விகிதமோ கணிப்போ அல்ல."
+          },
+          "te-IN": {
+            "subtitle": "స్పెయిన్ గణాంకాలు & INE",
+            "description": "ధృవీకరించబడిన INE సిరీస్ కోడ్‌ను ఉపయోగించి స్పెయిన్ అధికారిక గణాంకాలను పోల్చండి. సిరీస్ పేరు, గమనించిన కాలాలు మరియు యూనిట్లతో లభ్యమయ్యే సంఖ్యాత్మక వివరాలను పొందండి. నిర్వచించబడినప్పుడు అధికారిక మూల లింక్‌లతో చివరి రెండు ఉపయోగకరమైన విలువల నిరపేక్ష మార్పు మరియు గణిత శాతపు మార్పును పోల్చండి. నివేదికలో ఉదహరించే ముందు సూచికను తనిఖీ చేయడానికి ఉపయోగపడుతుంది. కనెక్టర్‌కు సిరీస్ కోడ్ అవసరం మరియు అంశం ఆధారంగా కోడ్‌ను కనుగొనదు. అందుబాటులో ఉన్న సిరీస్ చారిత్రకమైనది కావచ్చు; మార్పు స్వయంచాలకంగా వార్షిక రేటు లేదా అంచనా కాదు."
+          },
+          "th-TH": {
+            "subtitle": "สถิติสเปนและข้อมูล INE",
+            "description": "เปรียบเทียบสถิติทางการของสเปนโดยใช้รหัสชุดข้อมูล INE ที่ตรวจสอบแล้ว ดึงค่าสังเกตเชิงตัวเลขที่มีอยู่พร้อมชื่อชุดข้อมูล ช่วงเวลา และหน่วยนับ เปรียบเทียบสองค่าล่าสุดที่ใช้ได้ทั้งการเปลี่ยนแปลงแบบสัมบูรณ์และร้อยละเชิงคณิตศาสตร์เมื่อคำนวณได้ พร้อมรักษาลิงก์แหล่งข้อมูลทางการ เหมาะสำหรับตรวจเช็กตัวชี้วัดก่อนนำไปอ้างอิงในรายงาน ตัวเชื่อมต่อต้องใช้รหัสชุดข้อมูลและไม่ค้นหาจากหัวข้อ ชุดข้อมูลที่เข้าถึงได้อาจเป็นข้อมูลย้อนหลัง การเปลี่ยนแปลงไม่ได้หมายถึงอัตรารายปีหรือการคาดการณ์โดยอัตโนมัติ"
+          },
+          "tl": {
+            "subtitle": "Estadistika ng Spain at INE",
+            "description": "Ikumpara ang opisyal na estadistika ng Spain gamit ang beripikadong INE series code. Kunin ang mga available na numerikal na obserbasyon kasama ang pangalan ng serye, panahon, at yunit. Ikumpara ang huling dalawang magagamit na halaga gamit ang absolutong pagbabago at porsyentong pagbabago kung maaaring kalkulahin, na may opisyal na link. Kapaki-pakinabang sa pag-verify ng indicator bago banggitin sa ulat. Kailangan nito ng series code at hindi naghahanap ayon sa paksa. Maaaring historikal ang serye; hindi awtomatikong taunang rate o hula ang pagbabago."
+          },
+          "tr-TR": {
+            "subtitle": "İspanya istatistikleri ve INE",
+            "description": "Doğrulanmış bir INE seri kodu kullanarak İspanya'nın resmi istatistiklerini karşılaştırın. Seri adı, gözlemlenen dönemler ve birimlerle birlikte mevcut sayısal gözlemleri alın. Tanımlandığında resmi kaynak bağlantılarıyla son iki kullanılabilir değeri mutlak değişim ve aritmetik yüzde değişim açısından karşılaştırın. Bir raporda alıntılamadan önce göstergeyi kontrol etmek için kullanışlıdır. Bağlayıcı bir seri kodu gerektirir ve konuya göre kod bulmaz. Erişilebilen seri geçmişe ait olabilir; değişim otomatik olarak yıllık oran veya tahmin değildir."
+          },
+          "uk-UA": {
+            "subtitle": "Статистика Іспанії та INE",
+            "description": "Порівнюйте офіційну статистику Іспанії за перевіреним кодом серії INE. Отримуйте доступні числові спостереження з назвою серії, періодами та одиницями виміру. Порівнюйте два останні придатні значення за абсолютною та арифметичною відсотковою зміною, коли це можливо, зі збереженням офіційних посилань. Корисно для перевірки показника перед цитуванням у звіті. Конектор потребує коду серії і не знаходить його за темою. Доступна серія може бути історичною; зміна не є автоматично річним темпом чи прогнозом."
+          },
+          "ur": {
+            "subtitle": "سپین کے اعداد و شمار اور INE",
+            "description": "تصدیق شدہ INE سیریز کوڈ استعمال کرتے ہوئے اسپین کے سرکاری اعداد و شمار کا موازنہ کریں۔ سیریز کے نام، مشاہدہ شدہ ادوار اور اکائیوں کے ساتھ دستیاب عددی مشاہدات حاصل کریں۔ قابلِ حساب ہونے پر سرکاری ذرائع کے لنکس کے ساتھ آخری دو قابلِ استعمال قدروں کی مطلق اور حسابی فیصد تبدیلی کا موازنہ کریں۔ رپورٹ میں حوالہ دینے سے پہلے کسی اشاریے کی جانچ کے لیے مفید ہے۔ کنیکٹر کو سیریز کوڈ درکار ہوتا ہے اور یہ موضوع سے کوڈ تلاش نہیں کرتا۔ دستیاب سیریز تاریخی ہو سکتی ہے؛ تبدیلی خودکار طور پر سالانہ شرح یا پیش گوئی نہیں ہوتی۔"
+          },
+          "vi-VN": {
+            "subtitle": "Thống kê Tây Ban Nha & INE",
+            "description": "So sánh thống kê chính thức của Tây Ban Nha bằng mã chuỗi INE đã xác minh. Lấy các quan sát số hiện có cùng tên chuỗi, kỳ quan sát và đơn vị. So sánh hai giá trị sử dụng được gần nhất với mức thay đổi tuyệt đối và phần trăm số học khi xác định được, đồng thời giữ liên kết nguồn chính thức. Hữu ích để kiểm tra chỉ số trước khi trích dẫn trong báo cáo. Trình kết nối cần mã chuỗi và không tự tìm mã theo chủ đề. Chuỗi truy cập được có thể là dữ liệu lịch sử; mức thay đổi không mặc nhiên là tỷ lệ năm hay dự báo."
+          },
+          "zh-CN": {
+            "subtitle": "西班牙统计与INE指标",
+            "description": "使用经核实的INE序列代码对比西班牙官方统计数据。获取可用的数值观测结果及其序列名称、观测周期和单位；在可定义时对比最近两个有效数值的绝对变化与算术百分比变化，并保留官方来源链接。适合在报告引用前核验统计指标。该连接器需要输入序列代码，无法仅按主题检索代码；可访问的序列可能属于历史数据，两点间的变化并不自动等同于年化率或预测值。"
+          },
+          "zh-HK": {
+            "subtitle": "西班牙統計與INE指標",
+            "description": "使用經核實的INE序列代碼對比西班牙官方統計數據。獲取可用的數值觀測結果及其序列名稱、觀測週期和單位；在可定義時對比最近兩個有效數值的絕對變化與算術百分比變化，並保留官方來源連結。適合在報告引用前核驗統計指標。此連接器需要輸入序列代碼，無法僅按主題檢索代碼；可存取的序列可能屬歷史數據，兩點之間的變化並不自動等同於年化率或預測值。"
+          },
+          "zh-TW": {
+            "subtitle": "西班牙統計與INE指標",
+            "description": "使用經核實的INE序列代碼比較西班牙官方統計資料。取得可用的數值觀測結果及其序列名稱、觀測期間與單位；在可定義時比較最近兩個有效數值的絕對變化與算術百分比變化，並保留官方來源連結。適合在報告引用前核驗統計指標。此連接器需要提供序列代碼，無法僅依主題搜尋代碼；可存取的序列可能為歷史資料，其變化並不自動代表年化率或預測值。"
           }
         }
       }
@@ -110,7 +358,7 @@
   ],
   "license": "MIT",
   "name": "ine-evidence",
-  "version": "0.6.6",
+  "version": "0.6.7",
   "homepage": "https://aiplugins.megawebs.com/plugins/ine-evidence",
   "repository": "https://github.com/samihalawa/ine-evidence"
 }
