@@ -241,7 +241,7 @@
           },
           "nl-NL": {
             "subtitle": "Spaanse statistieken en INE",
-            "description": "Vergelijk officiële statistieken uit Spanje met een geverifieerde INE-reeks­code. Haal beschikbare numerieke waarnemingen op met reeksnaam, waargenomen perioden en eenheden. Vergelijk de laatste twee bruikbare waarden met absolute verandering en rekenkundige procentuele verandering indien gedefinieerd, met behoud van officiële bronlinks. Handig om een indicator te controleren vóór vermelding in een rapport. De connector vereist een reekscode en vindt deze niet op basis van een onderwerp. Een toegankelijke reeks kan historisch zijn; de verandering is niet automatisch een jaarpercentage of prognose."
+            "description": "Vergelijk officiële statistieken uit Spanje met een geverifieerde INE-reekscode. Haal beschikbare numerieke waarnemingen op met reeksnaam, waargenomen perioden en eenheden. Vergelijk de laatste twee bruikbare waarden met absolute verandering en rekenkundige procentuele verandering indien gedefinieerd, met behoud van officiële bronlinks. Handig om een indicator te controleren vóór vermelding in een rapport. De connector vereist een reekscode en vindt deze niet op basis van een onderwerp. Een toegankelijke reeks kan historisch zijn; de verandering is niet automatisch een jaarpercentage of prognose."
           },
           "pa": {
             "subtitle": "ਸਪੇਨ ਦੇ ਅੰਕੜੇ ਅਤੇ INE",
@@ -358,7 +358,7 @@
   ],
   "license": "MIT",
   "name": "ine-evidence",
-  "version": "0.6.8",
+  "version": "0.6.9",
   "homepage": "https://aiplugins.megawebs.com/plugins/ine-evidence",
   "repository": "https://github.com/samihalawa/ine-evidence"
 }

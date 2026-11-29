@@ -2,7 +2,7 @@
 
 Compare official statistics from Spain (estadísticas de España) using a verified INE series code. Show observed periods, units, values and arithmetic changes with source links.
 
-**Versión 0.6.8 · Conector MCP alojado e instrucciones complementarias · Agents AI Ltd. · MIT**
+**Versión 0.6.9 · Conector MCP alojado e instrucciones complementarias · Agents AI Ltd. · MIT**
 
 ## Instalación y uso
 
