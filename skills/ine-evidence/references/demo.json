@@ -54,6 +54,6 @@
       "The newest observation in this series is over 120 days old. This can be normal for annual series or indicate a discontinued/rebased series; check the operation's current tables before calling it current.",
       "This is a two-observation arithmetic comparison, not an annualised rate or a statement about statistical significance. Check units, base, adjustments, provisional flags and comparability before interpreting it."
     ],
-    "notice": "Independent software by Sami Halawa; not an official government service. Verify consequential decisions in the official source."
+    "notice": "Independent software by Agents AI Ltd.; not an official government service. Verify consequential decisions in the official source."
   }
 }

@@ -1,19 +1,19 @@
 {
   "name": "ine-evidence",
   "owner": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "sami@samihalawa.com"
   },
   "metadata": {
     "description": "Compare official statistics from Spain (estadísticas de España) using a verified INE series code. Show observed periods, units, values and arithmetic changes with source links.",
-    "version": "0.6.6"
+    "version": "0.6.8"
   },
   "plugins": [
     {
       "name": "ine-evidence",
       "source": "./",
       "description": "Compare official statistics from Spain (estadísticas de España) using a verified INE series code. Show observed periods, units, values and arithmetic changes with source links.",
-      "version": "0.6.6"
+      "version": "0.6.8"
     }
   ]
 }

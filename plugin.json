@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "author": {
     "email": "sami@samihalawa.com",
-    "name": "Sami Halawa"
+    "name": "Agents AI Ltd."
   },
   "description": "Compare official statistics from Spain (estadísticas de España) using a verified INE series code. Show observed periods, units, values and arithmetic changes with source links.",
   "extensions": {
@@ -16,7 +16,7 @@
           "Compare INE series IPC251852 and explain what its observed periods actually measure.",
           "Necesito un dato estadístico de España: ayúdame a verificar el código de serie oficial antes de compararlo."
         ],
-        "developerName": "Sami Halawa",
+        "developerName": "Agents AI Ltd.",
         "displayName": "Spain Statistics & INE",
         "logo": "./assets/logo.png",
         "longDescription": "Compare official statistics from Spain (España) using a verified INE series code. Get the available numeric observations with their series name, observed periods and units. Compare the last two usable values with absolute change and arithmetic percentage change when defined, keeping official source links. Useful for checking an indicator before citing it in a report. The connector needs a series code and does not discover it from a topic. An accessible series can be historical; the change is not automatically an annual rate or a forecast.",
@@ -358,7 +358,7 @@
   ],
   "license": "MIT",
   "name": "ine-evidence",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "homepage": "https://aiplugins.megawebs.com/plugins/ine-evidence",
   "repository": "https://github.com/samihalawa/ine-evidence"
 }
